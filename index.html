@@ -4,92 +4,431 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
     <title>Dina Baluno | Personal Portfolio</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap" rel="stylesheet">
+
     <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
 
-    <header>
+    <!-- NAVIGATION -->
+    <header class="site-header">
         <nav class="navbar">
-            <a href="#home" class="logo">DINA.</a>
+            <a href="#home" class="logo">dina<span>.</span></a>
 
             <ul class="nav-links">
                 <li><a href="#home">Home</a></li>
                 <li><a href="#about">About</a></li>
                 <li><a href="#skills">Skills</a></li>
                 <li><a href="#projects">Projects</a></li>
-                <li><a href="#contact">Contact</a></li>
+                <li><a href="#contact" class="nav-contact">Let's Talk ↗</a></li>
             </ul>
         </nav>
     </header>
 
+
     <main>
-        <section id="home" class="hero">
-            <p>Hello, I'm</p>
-            <h1>Dina Minandig Baluno</h1>
-            <h2>Computer Science Student</h2>
-            <p>
-                Exploring technology, learning new skills,
-                and creating meaningful digital projects.
-            </p>
-            <a href="#projects" class="btn">Explore My Work</a>
-        </section>
 
-        <section id="about" class="section">
-            <h2>About Me</h2>
-            <p>
-                I am a Bachelor of Science in Computer Science
-                student at Sultan Kudarat State University –
-                Isulan Campus. I enjoy learning programming,
-                exploring emerging technologies, and developing
-                projects that help solve real-world problems.
-            </p>
-        </section>
+        <!-- HERO SECTION -->
+        <section class="hero" id="home">
 
-        <section id="skills" class="section">
-            <h2>My Skills</h2>
-            <div class="skills-container">
-                <div>Python</div>
-                <div>Java</div>
-                <div>JavaScript</div>
-                <div>HTML</div>
-                <div>CSS</div>
-                <div>Flask</div>
-                <div>MySQL</div>
-                <div>Git & GitHub</div>
-            </div>
-        </section>
+            <div class="hero-content">
 
-        <section id="projects" class="section">
-            <h2>My Projects</h2>
+                <div class="hero-label">
+                    <span class="status-dot"></span>
+                    COMPUTER SCIENCE STUDENT
+                </div>
 
-            <div class="project-card">
-                <h3>CapstoneMap</h3>
-                <p>
-                    A Machine Learning-Based Research Trend Mining
-                    System for CCS Capstone Projects. It explores
-                    research topics, technologies, and trends
-                    through archived capstone projects.
+                <p class="hero-intro">Hello there, I'm</p>
+
+                <h1>
+                    Dina Minandig
+                    <span>Baluno.</span>
+                </h1>
+
+                <h2>
+                    Learning, creating, and growing
+                    <em>through technology.</em>
+                </h2>
+
+                <p class="hero-description">
+                    I'm a Computer Science student passionate about
+                    software development, databases, and emerging
+                    technologies. I enjoy turning ideas into practical
+                    digital projects while continuously learning
+                    and improving my skills.
                 </p>
-                <span>Python · Flask · MySQL · JavaScript</span>
+
+                <div class="hero-buttons">
+                    <a href="#projects" class="primary-btn">
+                        Explore My Projects ↗
+                    </a>
+
+                    <a href="#about" class="secondary-btn">
+                        Get to Know Me
+                    </a>
+                </div>
+
+                <div class="hero-socials">
+                    <a href="https://github.com/dinabaluno-cmyk"
+                       target="_blank" rel="noopener noreferrer">
+                        GitHub ↗
+                    </a>
+                    <span>•</span>
+                    <a href="mailto:dinabaluno@sksu.edu.ph">
+                        Email ↗
+                    </a>
+                </div>
+
             </div>
+
+            <div class="hero-visual">
+
+                <div class="decorative-circle circle-one"></div>
+                <div class="decorative-circle circle-two"></div>
+
+                <div class="profile-card">
+                    <div class="profile-top">
+                        <span>✿ A LITTLE ABOUT ME</span>
+                        <span>01 / 05</span>
+                    </div>
+
+                    <div class="profile-monogram">D.</div>
+
+                    <div class="profile-bottom">
+                        <h3>Dina Baluno</h3>
+                        <p>Student Developer · Creative Learner</p>
+                    </div>
+                </div>
+
+                <div class="floating-note note-one">
+                    <span>✦</span> Always learning
+                </div>
+
+                <div class="floating-note note-two">
+                    Code with purpose ♡
+                </div>
+
+            </div>
+
+            <div class="hero-side-text">PORTFOLIO — 2026</div>
+
         </section>
 
-        <section id="contact" class="section">
-            <h2>Get in Touch</h2>
-            <p>I'd love to connect and learn from others in technology.</p>
-            <p>Email: dinabaluno@sksu.edu.ph</p>
-            <a href="https://github.com/dinabaluno-cmyk" target="_blank">
-                Visit My GitHub
-            </a>
+
+        <!-- ABOUT SECTION -->
+        <section class="about-section section-padding" id="about">
+
+            <div class="section-heading">
+                <span class="section-label">01 — GET TO KNOW ME</span>
+                <h2>A little bit about <em>my journey.</em></h2>
+            </div>
+
+            <div class="about-grid">
+
+                <div class="about-main">
+                    <span class="about-symbol">“</span>
+
+                    <h3>
+                        Curious mind.
+                        <em>Creative ideas.</em>
+                        Endless possibilities.
+                    </h3>
+
+                    <p>
+                        I am currently pursuing a Bachelor of Science
+                        in Computer Science at Sultan Kudarat State
+                        University – Isulan Campus.
+                    </p>
+
+                    <p>
+                        My journey in technology is driven by curiosity
+                        and the desire to learn how software and digital
+                        systems work. I enjoy exploring programming,
+                        working with databases, and developing projects
+                        that bring ideas to life.
+                    </p>
+
+                    <p>
+                        As a student, I believe every project is an
+                        opportunity to learn something new, improve
+                        my abilities, and grow as a future developer.
+                    </p>
+                </div>
+
+                <div class="about-details">
+
+                    <div class="detail-card">
+                        <span class="detail-icon">♡</span>
+                        <span class="detail-label">EDUCATION</span>
+                        <h3>BS Computer Science</h3>
+                        <p>Sultan Kudarat State University</p>
+                        <p>Isulan Campus</p>
+                    </div>
+
+                    <div class="detail-card">
+                        <span class="detail-icon">✧</span>
+                        <span class="detail-label">CURRENT STATUS</span>
+                        <h3>Undergraduate Student</h3>
+                        <p>Expected Graduation: 2028</p>
+                    </div>
+
+                    <div class="detail-card">
+                        <span class="detail-icon">⌘</span>
+                        <span class="detail-label">AREAS OF INTEREST</span>
+                        <h3>Technology & Development</h3>
+                        <p>Software · Databases · AI · Web Development</p>
+                    </div>
+
+                </div>
+
+            </div>
+
         </section>
+
+
+        <!-- SKILLS SECTION -->
+        <section class="skills-section section-padding" id="skills">
+
+            <div class="section-heading">
+                <span class="section-label">02 — WHAT I'M LEARNING</span>
+                <h2>My growing set of <em>skills.</em></h2>
+                <p>
+                    Technologies and tools I have explored through
+                    coursework and personal projects.
+                </p>
+            </div>
+
+            <div class="skills-grid">
+
+                <div class="skill-card">
+                    <span class="skill-number">01</span>
+                    <span class="skill-icon">⌨</span>
+                    <h3>Programming</h3>
+                    <p>Writing code and developing application logic.</p>
+                    <div class="skill-tags">
+                        <span>Python</span>
+                        <span>Java</span>
+                        <span>JavaScript</span>
+                    </div>
+                </div>
+
+                <div class="skill-card">
+                    <span class="skill-number">02</span>
+                    <span class="skill-icon">⌘</span>
+                    <h3>Web Development</h3>
+                    <p>Building web interfaces and application features.</p>
+                    <div class="skill-tags">
+                        <span>HTML</span>
+                        <span>CSS</span>
+                        <span>Flask</span>
+                    </div>
+                </div>
+
+                <div class="skill-card">
+                    <span class="skill-number">03</span>
+                    <span class="skill-icon">▤</span>
+                    <h3>Database Management</h3>
+                    <p>Organizing, storing, and managing application data.</p>
+                    <div class="skill-tags">
+                        <span>MySQL</span>
+                        <span>SQL</span>
+                    </div>
+                </div>
+
+                <div class="skill-card">
+                    <span class="skill-number">04</span>
+                    <span class="skill-icon">✧</span>
+                    <h3>Development Tools</h3>
+                    <p>Tools used for coding and project development.</p>
+                    <div class="skill-tags">
+                        <span>Git</span>
+                        <span>GitHub</span>
+                        <span>VS Code</span>
+                    </div>
+                </div>
+
+                <div class="skill-card">
+                    <span class="skill-number">05</span>
+                    <span class="skill-icon">◈</span>
+                    <h3>Machine Learning</h3>
+                    <p>Exploring data analysis and similarity techniques.</p>
+                    <div class="skill-tags">
+                        <span>Scikit-learn</span>
+                        <span>TF-IDF</span>
+                        <span>Cosine Similarity</span>
+                    </div>
+                </div>
+
+                <div class="skill-card">
+                    <span class="skill-number">06</span>
+                    <span class="skill-icon">♡</span>
+                    <h3>Personal Strengths</h3>
+                    <p>Skills I continue to develop through learning and teamwork.</p>
+                    <div class="skill-tags">
+                        <span>Problem Solving</span>
+                        <span>Creativity</span>
+                        <span>Adaptability</span>
+                    </div>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- PROJECTS SECTION -->
+        <section class="projects-section section-padding" id="projects">
+
+            <div class="section-heading">
+                <span class="section-label">03 — MY WORK</span>
+                <h2>Things I've been <em>creating.</em></h2>
+                <p>
+                    A collection of projects and ideas developed
+                    throughout my learning journey.
+                </p>
+            </div>
+
+            <div class="projects-grid">
+
+                <article class="project-card featured-project">
+
+                    <div class="project-preview capstone-preview">
+                        <span class="preview-label">FEATURED PROJECT</span>
+                        <div class="preview-content">
+                            <span class="preview-icon">⌘</span>
+                            <h3>CapstoneMap</h3>
+                            <p>Research Trend Mining System</p>
+                            <div class="preview-bars">
+                                <span></span>
+                                <span></span>
+                                <span></span>
+                                <span></span>
+                            </div>
+                        </div>
+                        <span class="preview-decoration">✳</span>
+                    </div>
+
+                    <div class="project-info">
+                        <div class="project-meta">
+                            <span>PERSONAL DEVELOPMENT PROJECT</span>
+                            <span>01</span>
+                        </div>
+
+                        <h3>CapstoneMap</h3>
+
+                        <p>
+                            A Machine Learning-Based Research Trend
+                            Mining System for CCS Capstone Projects.
+                            The system explores research topics,
+                            technologies, categories, and trends
+                            through archived capstone projects.
+                        </p>
+
+                        <div class="project-tech">
+                            <span>Python</span>
+                            <span>Flask</span>
+                            <span>MySQL</span>
+                            <span>JavaScript</span>
+                            <span>Machine Learning</span>
+                        </div>
+
+                        <span class="project-status">
+                            ✦ Currently in Development
+                        </span>
+                    </div>
+
+                </article>
+
+                <article class="project-card upcoming-project">
+
+                    <div class="upcoming-preview">
+                        <span>✿</span>
+                        <h3>More to come</h3>
+                        <p>Every new project is another step forward.</p>
+                    </div>
+
+                    <div class="project-info">
+                        <div class="project-meta">
+                            <span>FUTURE PROJECTS</span>
+                            <span>02</span>
+                        </div>
+
+                        <h3>What's Next?</h3>
+
+                        <p>
+                            I'm continuously learning and exploring
+                            new technologies. More projects will be
+                            added here as I continue my journey.
+                        </p>
+
+                        <span class="project-status">
+                            ♡ More projects coming soon
+                        </span>
+                    </div>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- CONTACT SECTION -->
+        <section class="contact-section section-padding" id="contact">
+
+            <div class="contact-card">
+
+                <span class="section-label">04 — LET'S CONNECT</span>
+
+                <h2>
+                    Have something in
+                    <em>mind?</em>
+                </h2>
+
+                <p>
+                    I'm always open to learning, connecting with
+                    fellow students, and exploring opportunities
+                    in the world of technology.
+                </p>
+
+                <a href="mailto:dinabaluno@sksu.edu.ph"
+                   class="primary-btn">
+                    Send Me an Email ↗
+                </a>
+
+                <div class="contact-links">
+                    <a href="https://github.com/dinabaluno-cmyk"
+                       target="_blank" rel="noopener noreferrer">
+                        GitHub ↗
+                    </a>
+
+                    <a href="mailto:dinabaluno@sksu.edu.ph">
+                        Email ↗
+                    </a>
+                </div>
+
+            </div>
+
+        </section>
+
     </main>
 
-    <footer>
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+        <a href="#home" class="footer-logo">dina.</a>
+        <p>Made with curiosity and a little bit of pink ♡</p>
         <p>© 2026 Dina Minandig Baluno. All rights reserved.</p>
     </footer>
 
+
     <script src="script.js"></script>
+
 </body>
 </html>
-
